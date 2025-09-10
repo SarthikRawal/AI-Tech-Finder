@@ -1,4 +1,4 @@
-# Tech Finder App 🔍📱
+# Find My Product 🔍📱
 
 An AI-powered mobile app built with **React Native** and **Expo Go** that makes discovering tech products effortless.  
 Users can enter a natural language prompt, which triggers the **Gemini API** to traverse through the product catalog and return a list of relevant products.  

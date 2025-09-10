@@ -24,6 +24,10 @@ Each result includes ratings ⭐ and a short description, making product discove
 ## 🚀 Getting Started
 
 ### 1. Clone the repository
+### 2. To run the app you must have: expo go installed on your device
+
 ```bash
-git clone https://github.com/your-username/tech-search-app.git
-cd tech-search-app
+https://github.com/SarthikRawal/Find-My-Product.git
+cd Find-My-Product
+npm i
+npx expo start 
